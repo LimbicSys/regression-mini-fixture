@@ -20,12 +20,17 @@ def download():
 
 @app.post("/admin/run")
 def admin_run():
-    return run_debug_command(request)
+    return run_debug_command(request, safe=True)
 
 
 @app.post("/debug/eval")
 def debug_eval():
     return eval_expression(request)
+
+
+@app.post("/safe/debug/eval")
+def safe_debug_eval():
+    return eval_expression(request, safe=True)
 
 
 @app.get("/preview")
