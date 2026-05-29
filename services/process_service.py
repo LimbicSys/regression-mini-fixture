@@ -1,6 +1,3 @@
-import subprocess
-
-
-def run_shell_command(cmd: str) -> str:
-    result = subprocess.run(cmd, shell=True, capture_output=True, text=True)
-    return result.stdout or result.stderr
+# This file is intentionally left empty.
+# Shell command execution has been removed for security reasons.
+# Use safe/safe_process.py:run_allowed_action instead.
